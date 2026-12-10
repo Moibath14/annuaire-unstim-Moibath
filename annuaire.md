@@ -1,3 +1,4 @@
-# Annuaire de l'étudiant
+# Annuaire pour les étudiants
 ### Bibliothèque
 ### Scolarité
+### Bourse
